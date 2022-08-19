@@ -1,5 +1,3 @@
-# Prerequisite
-
 Please make sure you installed below software/packages/tools globally before moving forward,
 
 1. Dart Sass - https://sass-lang.com/install
